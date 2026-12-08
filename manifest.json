@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "adithya.minimized-bar",
+  "name": "Minimized Bar",
+  "version": "1.0.0",
+  "author": "adithya",
+  "description": "Auto-hiding floating right bar for minimized windows",
+  "kinds": [
+    "service"
+  ],
+  "entryPoints": {
+    "service": "Service.qml"
+  }
+}
